@@ -6,7 +6,7 @@ Este projeto foi desenvolvido em linguagem C e tem como objetivo implementar uma
 
 O programa permite ao usuário inserir valores, buscar elementos, exibir os dados em ordem crescente, visualizar a árvore de forma estruturada e reiniciar toda a árvore através de um menu interativo no terminal.
 
----
+--- 
 
 ## Funcionalidades
 
