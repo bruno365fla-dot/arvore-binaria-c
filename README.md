@@ -135,4 +135,4 @@ O trabalho tem como finalidade praticar os conceitos de:
 ## Autor
 
 Bruno Rosa  
-Graduando em Engenharia Computacional
+Graduando em Engenharia da Computação
